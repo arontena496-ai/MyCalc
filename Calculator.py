@@ -100,7 +100,7 @@ def mainfunc(targetData):
                 continue
  
             if(dataT.isnumeric() == False):
-                tmpsign = dataT
+                tmpsign = dataT 
             else:
                 prevdata = dataT
  
